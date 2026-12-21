@@ -11,6 +11,7 @@ or 1080p result to your Aisma Library.
 - **ChatGPT plugin:** [Aisma in ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6af464388c4881919dab901a9adfd4d9)
 - **REST API:** `https://api.aisma.ai/v1` ([OpenAPI 3.1](https://api.aisma.ai/v1/openapi.json))
 - **Developer docs:** https://aisma.ai/developers
+- **Setup guide for Claude, Cursor and other MCP clients:** [Video editing MCP server](https://aisma.ai/video-editing-mcp-server)
 - **MCP Registry name:** `ai.aisma/aisma`
 
 This repository holds documentation, the registry `server.json` and small client examples. The server
